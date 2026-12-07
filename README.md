@@ -2,7 +2,7 @@
 
 My personal resume/portfolio website built with JavaScript and deployed on Vercel.
 
-🔗 **Live Site:** [atharva-kumkar-resume.vercel.app](https://atharva-kumkar-resume.vercel.app)
+🔗 **Live Site:** [[atharva-kumkar-resume.vercel.app](https://atharva-kumkar-resume.vercel.app)](https://atharvakumkar.github.io/Atharva-Kumkar-Resume-Website/)
 
 ---
 
