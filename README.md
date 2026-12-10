@@ -39,15 +39,6 @@ Atharva-Kumkar-Resume-Website/
 
 ---
 
-## Tech Stack
-
-| Layer      | Technology        |
-|------------|-------------------|
-| Frontend   | JavaScript (99%), HTML, CSS |
-| Hosting    | Vercel            |
-
----
-
 ## Getting Started
 
 ### Prerequisites
